@@ -6,7 +6,7 @@ Features: product catalogue with search, category filter, sorting and pagination
 product pages; session-based cart; checkout that saves orders and reduces stock;
 order confirmation page.
 
-## Requirements
+# Requirements
 
 - PHP 8.2 or newer (with the `sqlite3`, `mbstring`, `openssl`, `xml`, `ctype`, `fileinfo` extensions)
 - Composer
