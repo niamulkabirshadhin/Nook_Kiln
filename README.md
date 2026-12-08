@@ -25,7 +25,7 @@ Then open http://localhost:8000
 
 The database is a SQLite file at `database/database.sqlite` (already created, empty).
 
-## Where things are
+# Where things are
 
 - `app/Http/Controllers/` – shop, cart and checkout controllers
 - `app/Support/Cart.php` – the session cart
